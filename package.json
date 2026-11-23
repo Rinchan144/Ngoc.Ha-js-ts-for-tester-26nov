@@ -1,0 +1,36 @@
+{
+  "name": "js-ts-for-tester",
+  "version": "1.0.0",
+  "main": "index.js",
+  "engines": {
+    "node": "26.13.0",
+    "npm": "11.20.0"
+  },
+  "scripts": {
+    "hello": "node bai-01-cai-dat/hello.js",
+    "hello:env": "node bai-01-cai-dat/hello-env.js",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "codegen": "playwright codegen",
+    "typecheck": "tsc --noEmit",
+    "info": "node bai-01-cai-dat/info.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "playwright": "^1.65.1",
+    "selenium-webdriver": "^4.46.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
